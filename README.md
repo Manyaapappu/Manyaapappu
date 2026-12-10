@@ -8,6 +8,23 @@
 |:--|:--|:--|
 | **[ap-agent-security](https://github.com/Manyaapappu/ap-agent-security)** | An AI agent that processes invoices, plus an attack suite that tries to trick it with hidden instructions, and the defenses that stop it | ![in progress](https://img.shields.io/badge/in%20progress-fbbf24?style=flat-square) |
 
+### Toolkit
+
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=py,js,ts,php,html,css" height="40" /> <img src="icons/sql.svg" height="40" alt="SQL" title="SQL" /></td>
+  </tr>
+  <tr>
+    <td><b>Web & tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,nodejs,git" height="40" /></td>
+  </tr>
+  <tr>
+    <td><b>Data & back end</b></td>
+    <td><img src="https://skillicons.dev/icons?i=supabase,postgres" height="40" /> <img src="icons/streamlit.svg" height="40" alt="Streamlit" title="Streamlit" /></td>
+  </tr>
+</table>
+
 ### Say hi
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1512?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzM0ZDM5OSIgZD0iTTMgMmgxOGExIDEgMCAwIDEgMSAxdjE4YTEgMSAwIDAgMS0xIDFIM2ExIDEgMCAwIDEtMS0xVjNhMSAxIDAgMCAxIDEtMXptMy4zIDcuNVYxOWgzVjkuNXptMS41LTQuNmExLjc1IDEuNzUgMCAxIDAgMCAzLjUgMS43NSAxLjc1IDAgMCAwIDAtMy41ek0xMS4yIDkuNVYxOWgzdi00LjljMC0xLjQuNi0yLjMgMS44LTIuMyAxLjEgMCAxLjYuOCAxLjYgMi4ydjVoM3YtNS42YzAtMy0xLjYtNC4yLTMuNy00LjItMS40IDAtMi4zLjYtMi44IDEuNFY5LjV6IiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48L3N2Zz4K)](https://www.linkedin.com/in/sree-manya-pappu-82ab77240/)
