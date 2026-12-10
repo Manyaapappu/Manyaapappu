@@ -1,16 +1,22 @@
-## Hi there 👋
+<img src="banner.svg" width="100%" alt="Manya Pappu: AI/ML, Security, Computer Science" />
 
-<!--
-**Manyaapappu/Manyaapappu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://skillicons.dev/icons?i=py,js,html,css,git,github,vscode" height="34" />
+
+<br><br>
+
+Computer Information Technology + Math at CSUN.<br>
+I like machine learning, security, and building software that holds up when someone tries to break it.
+
+<br>
+
+<b><a href="https://github.com/Manyaapappu/ap-agent-security">ap-agent-security</a></b> · testing how AI agents get tricked by hidden instructions, and how to stop it (in progress)
+
+<br>
+
+<a href="https://www.linkedin.com/in/sree-manya-pappu-82ab77240/">LinkedIn</a>
+
+</div>
