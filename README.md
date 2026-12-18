@@ -7,6 +7,7 @@
 | Project | What it is | Status |
 |:--|:--|:--|
 | **[ap-agent-security](https://github.com/Manyaapappu/ap-agent-security)** | An AI agent that processes invoices, plus an attack suite that tries to trick it with hidden instructions, and the defenses that stop it | ![in progress](https://img.shields.io/badge/in%20progress-fbbf24?style=flat-square) |
+| **[cloud-threat-detection-lab](https://github.com/Manyaapappu/cloud-threat-detection-lab)** | A small company network in AWS that I attacked with real techniques and built detection for (31% → 88% coverage), plus chainhunt, a Python tool that turns thousands of alerts into one attack story | ![complete](https://img.shields.io/badge/complete-34d399?style=flat-square) |
 
 ### Toolkit
 
@@ -16,11 +17,11 @@
     <td><img src="https://skillicons.dev/icons?i=py,js,ts,php,html,css" height="40" /> <img src="icons/sql.svg" height="40" alt="SQL" title="SQL" /></td>
   </tr>
   <tr>
-    <td><b>Web & tools</b></td>
+    <td><b>Web &amp; tools</b></td>
     <td><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,nodejs,git" height="40" /></td>
   </tr>
   <tr>
-    <td><b>Data & back end</b></td>
+    <td><b>Data &amp; back end</b></td>
     <td><img src="https://skillicons.dev/icons?i=supabase,postgres" height="40" /> <img src="icons/streamlit.svg" height="40" alt="Streamlit" title="Streamlit" /></td>
   </tr>
 </table>
