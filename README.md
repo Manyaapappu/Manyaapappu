@@ -14,7 +14,7 @@
 <table>
   <tr>
     <td><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=py,js,ts,php,html,css" height="40" /> <img src="icons/sql.svg" height="40" alt="SQL" title="SQL" /></td>
+    <td><img src="https://skillicons.dev/icons?i=py,js,ts,php,html,css" height="40" /></td>
   </tr>
   <tr>
     <td><b>Web &amp; tools</b></td>
@@ -22,7 +22,11 @@
   </tr>
   <tr>
     <td><b>Data &amp; back end</b></td>
-    <td><img src="https://skillicons.dev/icons?i=supabase,postgres" height="40" /> <img src="icons/streamlit.svg" height="40" alt="Streamlit" title="Streamlit" /></td>
+    <td><img src="https://skillicons.dev/icons?i=supabase,postgres" height="40" /></td>
+  </tr>
+  <tr>
+    <td><b>Cloud &amp; security</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,terraform,linux,bash,githubactions" height="40" /></td>
   </tr>
 </table>
 
